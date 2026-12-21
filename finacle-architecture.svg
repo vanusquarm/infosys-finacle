@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1685" viewBox="0 0 1600 1685">
+  <style>
+    text { font-family: Lato, Arial, sans-serif; fill: #142a43; }
+    .title { font-size: 38px; font-weight: 800; }
+    .subtitle { font-size: 19px; fill: #53677d; }
+    .heading { font-size: 22px; font-weight: 800; letter-spacing: 1.4px; }
+    .number { font-size: 16px; font-weight: 800; fill: white; }
+    .name { font-size: 18px; font-weight: 800; }
+    .description { font-size: 15px; fill: #53677d; }
+    .section { fill: white; stroke: #d7e1eb; stroke-width: 2; }
+    .card { fill: #f3f7fb; stroke: #e0e9f1; }
+    .arrow { stroke: #7a90a5; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#7a90a5"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1685" fill="#f5f8fc"/>
+  <text x="48" y="67" class="title">Infosys Finacle · High-level architecture</text>
+  <text x="48" y="104" class="subtitle">Conceptual view of channels, services and shared capabilities</text>
+
+  <rect x="48" y="140" width="1504" height="202" rx="14" class="section"/>
+  <circle cx="82" cy="174" r="18" fill="#1976a3"/><text x="82" y="180" text-anchor="middle" class="number">01</text>
+  <text x="114" y="182" class="heading">CHANNELS / UI</text>
+  <g class="card">
+    <rect x="74" y="207" width="345" height="34" rx="6"/><rect x="430" y="207" width="345" height="34" rx="6"/><rect x="786" y="207" width="345" height="34" rx="6"/><rect x="1142" y="207" width="345" height="34" rx="6"/>
+    <rect x="74" y="250" width="345" height="34" rx="6"/><rect x="430" y="250" width="345" height="34" rx="6"/><rect x="786" y="250" width="345" height="34" rx="6"/><rect x="1142" y="250" width="345" height="34" rx="6"/>
+    <rect x="74" y="293" width="345" height="34" rx="6"/><rect x="430" y="293" width="345" height="34" rx="6"/><rect x="786" y="293" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="230">AC_POD_FE</text><text x="446" y="230">LA_POD_FE</text><text x="802" y="230">LM_POD_FE</text><text x="1158" y="230">PY_POD_FE</text>
+    <text x="90" y="273">RF_POD_FE</text><text x="446" y="273">TF_POD_FE</text><text x="802" y="273">VA_POD_FE</text><text x="1158" y="273">WMS_FE</text>
+    <text x="90" y="316">ALERTS_UI</text><text x="446" y="316">CDH_CIFUI</text><text x="802" y="316">LOS_ORIGUI</text>
+  </g>
+  <path d="M800 346 V371" class="arrow"/>
+
+  <rect x="48" y="380" width="1504" height="356" rx="14" class="section"/>
+  <circle cx="82" cy="414" r="18" fill="#257d84"/><text x="82" y="420" text-anchor="middle" class="number">02</text>
+  <text x="114" y="422" class="heading">BUSINESS SERVICES</text>
+  <g class="card">
+    <rect x="74" y="447" width="345" height="58" rx="6"/><rect x="430" y="447" width="345" height="58" rx="6"/><rect x="786" y="447" width="345" height="58" rx="6"/><rect x="1142" y="447" width="345" height="58" rx="6"/>
+    <rect x="74" y="516" width="345" height="58" rx="6"/><rect x="430" y="516" width="345" height="58" rx="6"/><rect x="786" y="516" width="345" height="58" rx="6"/><rect x="1142" y="516" width="345" height="58" rx="6"/>
+    <rect x="74" y="585" width="345" height="58" rx="6"/><rect x="430" y="585" width="345" height="58" rx="6"/><rect x="786" y="585" width="345" height="58" rx="6"/><rect x="1142" y="585" width="345" height="58" rx="6"/>
+    <rect x="74" y="654" width="345" height="58" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="469">AC_POD_BE</text><text x="446" y="469">LA_POD_BE</text><text x="802" y="469">LM_POD_BE</text><text x="1158" y="469">PY_POD_BE</text>
+    <text x="90" y="538">RF_POD_BE</text><text x="446" y="538">TF_POD_BE</text><text x="802" y="538">VA_POD_BE</text><text x="1158" y="538">WMS_BE</text>
+    <text x="90" y="607">FT_APP</text><text x="446" y="607">LOS_ORIG</text><text x="802" y="607">CDH_CIF</text><text x="1158" y="607">CDH_CIF360</text>
+    <text x="90" y="676">UNISER</text>
+  </g>
+  <g class="description">
+    <text x="90" y="491">Account Services</text><text x="446" y="491">Loan Application Services</text><text x="802" y="491">Loan Management</text><text x="1158" y="491">Payments</text>
+    <text x="90" y="560">Reference / Retail Finance</text><text x="446" y="560">Trade Finance</text><text x="802" y="560">Virtual Accounts</text><text x="1158" y="560">Wealth Management</text>
+    <text x="90" y="629">Funds Transfer</text><text x="446" y="629">Loan Origination</text><text x="802" y="629">Customer Information</text><text x="1158" y="629">Customer 360</text>
+    <text x="90" y="698">Universal Services</text>
+  </g>
+  <path d="M800 740 V765" class="arrow"/>
+
+  <rect x="48" y="774" width="1504" height="158" rx="14" class="section"/>
+  <circle cx="82" cy="808" r="18" fill="#6657a5"/><text x="82" y="814" text-anchor="middle" class="number">03</text>
+  <text x="114" y="816" class="heading">INTEGRATION LAYER</text>
+  <g class="card">
+    <rect x="74" y="841" width="345" height="34" rx="6"/><rect x="430" y="841" width="345" height="34" rx="6"/><rect x="786" y="841" width="345" height="34" rx="6"/><rect x="1142" y="841" width="345" height="34" rx="6"/>
+    <rect x="74" y="884" width="345" height="34" rx="6"/><rect x="430" y="884" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="864">FIP</text><text x="446" y="864">WMS_FIP</text><text x="802" y="864">CHANNEL_PARTNER</text><text x="1158" y="864">MESSAGEHUB</text>
+    <text x="90" y="907">DISPATCHER</text><text x="446" y="907">TXNHANDLER-APP</text>
+  </g>
+  <path d="M800 936 V961" class="arrow"/>
+
+  <rect x="48" y="970" width="1504" height="115" rx="14" class="section"/>
+  <circle cx="82" cy="1004" r="18" fill="#b27931"/><text x="82" y="1010" text-anchor="middle" class="number">04</text>
+  <text x="114" y="1012" class="heading">PAYMENT SERVICES</text>
+  <g class="card">
+    <rect x="74" y="1037" width="345" height="34" rx="6"/><rect x="430" y="1037" width="345" height="34" rx="6"/><rect x="786" y="1037" width="345" height="34" rx="6"/><rect x="1142" y="1037" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="1060">SWIFT-INBOUND-PAYMENT</text><text x="446" y="1060">SWIFT-OUTBOUND-PAYMENT</text><text x="802" y="1060">RTGSGH-OUTBOUND-PAYMENT</text><text x="1158" y="1060">FT_APP</text>
+  </g>
+  <path d="M800 1089 V1114" class="arrow"/>
+
+  <rect x="48" y="1123" width="1504" height="158" rx="14" class="section"/>
+  <circle cx="82" cy="1157" r="18" fill="#4d728c"/><text x="82" y="1163" text-anchor="middle" class="number">05</text>
+  <text x="114" y="1165" class="heading">SHARED COMPONENTS</text>
+  <g class="card">
+    <rect x="74" y="1190" width="345" height="34" rx="6"/><rect x="430" y="1190" width="345" height="34" rx="6"/><rect x="786" y="1190" width="345" height="34" rx="6"/><rect x="1142" y="1190" width="345" height="34" rx="6"/>
+    <rect x="74" y="1233" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="1213">FININFRA</text><text x="446" y="1213">WMS_FININFRA</text><text x="802" y="1213">DB_MODEL</text><text x="1158" y="1213">COMMON-PO-HANDLER</text>
+    <text x="90" y="1256">LOGGING_METRICS</text>
+  </g>
+  <path d="M800 1285 V1310" class="arrow"/>
+
+  <rect x="48" y="1319" width="1504" height="115" rx="14" class="section"/>
+  <circle cx="82" cy="1353" r="18" fill="#3c8580"/><text x="82" y="1359" text-anchor="middle" class="number">06</text>
+  <text x="114" y="1361" class="heading">REPORTING</text>
+  <g class="card">
+    <rect x="74" y="1386" width="345" height="34" rx="6"/><rect x="430" y="1386" width="345" height="34" rx="6"/><rect x="786" y="1386" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="1409">FINRPT</text><text x="446" y="1409">FT_FINRPT</text><text x="802" y="1409">WMS_FINRPT</text>
+  </g>
+  <path d="M800 1438 V1463" class="arrow"/>
+
+  <rect x="48" y="1472" width="1504" height="115" rx="14" class="section"/>
+  <circle cx="82" cy="1506" r="18" fill="#aa5b68"/><text x="82" y="1512" text-anchor="middle" class="number">07</text>
+  <text x="114" y="1514" class="heading">ALERTING</text>
+  <g class="card">
+    <rect x="74" y="1539" width="345" height="34" rx="6"/><rect x="430" y="1539" width="345" height="34" rx="6"/>
+  </g>
+  <g class="name">
+    <text x="90" y="1562">ALERT_SERVER</text><text x="446" y="1562">ALERT_SERVER_ACK</text>
+  </g>
+  <text x="48" y="1642" class="subtitle">Arrows indicate the conceptual layer order, not individual component dependencies.</text>
+</svg>
